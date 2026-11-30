@@ -1,0 +1,170 @@
+{
+ "synthetique": {
+  "S1 50 Hz": {
+   "notch r=0.99": {
+    "SNR_dB": 38.95,
+    "residu_fm": 0.0003
+   },
+   "notch r=0.95": {
+    "SNR_dB": 26.75,
+    "residu_fm": 0.0003
+   },
+   "Wiener M=2": {
+    "SNR_dB": 54.39,
+    "residu_fm": 0.0005
+   },
+   "Wiener M=6": {
+    "SNR_dB": 64.21,
+    "residu_fm": 0.0001
+   },
+   "LMS M=2 μ=0.1": {
+    "SNR_dB": 17.94,
+    "residu_fm": 0.0003
+   },
+   "entrée (non filtrée)": {
+    "SNR_dB": -1.95,
+    "residu_fm": 0.3
+   }
+  },
+  "S2 50.4 Hz": {
+   "notch r=0.99": {
+    "SNR_dB": 5.04,
+    "residu_fm": 0.134
+   },
+   "notch r=0.95": {
+    "SNR_dB": 17.69,
+    "residu_fm": 0.0293
+   },
+   "Wiener M=2": {
+    "SNR_dB": 62.23,
+    "residu_fm": 0.0002
+   },
+   "Wiener M=6": {
+    "SNR_dB": 53.53,
+    "residu_fm": 0.0005
+   },
+   "LMS M=2 μ=0.1": {
+    "SNR_dB": 18.04,
+    "residu_fm": 0.0004
+   },
+   "entrée (non filtrée)": {
+    "SNR_dB": -1.95,
+    "residu_fm": 0.3001
+   }
+  },
+  "S3 AM": {
+   "notch r=0.99": {
+    "SNR_dB": 19.49,
+    "residu_fm": 0.0033
+   },
+   "notch r=0.95": {
+    "SNR_dB": 25.81,
+    "residu_fm": 0.0006
+   },
+   "Wiener M=2": {
+    "SNR_dB": 6.97,
+    "residu_fm": 0.0088
+   },
+   "Wiener M=6": {
+    "SNR_dB": 6.97,
+    "residu_fm": 0.0091
+   },
+   "LMS M=2 μ=0.1": {
+    "SNR_dB": 16.03,
+    "residu_fm": 0.0029
+   },
+   "entrée (non filtrée)": {
+    "SNR_dB": -2.24,
+    "residu_fm": 0.2908
+   }
+  },
+  "S4 H3": {
+   "notch r=0.99": {
+    "SNR_dB": 8.5,
+    "residu_fm": 0.0003
+   },
+   "notch r=0.95": {
+    "SNR_dB": 8.39,
+    "residu_fm": 0.0003
+   },
+   "Wiener M=2": {
+    "SNR_dB": 9.78,
+    "residu_fm": 0.0035
+   },
+   "Wiener M=6": {
+    "SNR_dB": 33.66,
+    "residu_fm": 0.0001
+   },
+   "LMS M=2 μ=0.1": {
+    "SNR_dB": 8.8,
+    "residu_fm": 0.0035
+   },
+   "entrée (non filtrée)": {
+    "SNR_dB": -2.33,
+    "residu_fm": 0.3
+   }
+  }
+ },
+ "notch_attenuation_50.4Hz_dB": {
+  "0.99": -7.0,
+  "0.95": -20.2
+ },
+ "notch_bande_3dB_Hz": {
+  "0.99": 1.59,
+  "0.95": 7.96
+ },
+ "reel": {
+  "S1 50 Hz": {
+   "notch r=0.99": {
+    "SNR_dB": 32.99,
+    "residu_fm": 1.2642
+   },
+   "notch r=0.95": {
+    "SNR_dB": 27.43,
+    "residu_fm": 0.4516
+   },
+   "Wiener M=2": {
+    "SNR_dB": 54.39,
+    "residu_fm": 0.3592
+   },
+   "Wiener M=6": {
+    "SNR_dB": 54.3,
+    "residu_fm": 0.3629
+   },
+   "LMS M=2 μ=0.1": {
+    "SNR_dB": 22.85,
+    "residu_fm": 0.4748
+   },
+   "entrée (non filtrée)": {
+    "SNR_dB": -2.68,
+    "residu_fm": 256.4557
+   }
+  },
+  "S2 50.4 Hz": {
+   "notch r=0.99": {
+    "SNR_dB": 0.35,
+    "residu_fm": 180.9079
+   },
+   "notch r=0.95": {
+    "SNR_dB": 11.62,
+    "residu_fm": 48.7779
+   },
+   "Wiener M=2": {
+    "SNR_dB": 45.63,
+    "residu_fm": 0.9847
+   },
+   "Wiener M=6": {
+    "SNR_dB": 45.5,
+    "residu_fm": 0.9999
+   },
+   "LMS M=2 μ=0.1": {
+    "SNR_dB": 23.01,
+    "residu_fm": 0.804
+   },
+   "entrée (non filtrée)": {
+    "SNR_dB": -2.68,
+    "residu_fm": 256.5175
+   }
+  }
+ }
+}
