@@ -1,6 +1,6 @@
 # TP Wiener Filter : filtrage adaptatif des signaux ECG
 
-**Auteur :** HEND Tarek
+**Auteur :** HEND Tarek, étudiant de Dr. BERANGER
 **Cadre :** ENSEA, spécialisation EVE 2026/27, cours « Caractérisation des signaux physiologiques »
 **D'après le TP de :** Aymeric Histace et Laurence Hafemeister
 
